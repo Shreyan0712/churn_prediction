@@ -1,0 +1,13 @@
+id,churn,probablity,risk,recommendation,created_at
+1,0,0.0393,Low,Regular engagement and customer satisfaction follow-up,2026-02-07 16:35:24
+2,0,0.0393,Low,Regular engagement and customer satisfaction follow-up,2026-02-07 16:37:03
+3,0,0.0393,Low,Regular engagement and customer satisfaction follow-up,2026-02-07 16:42:44
+4,1,1.0,High,"Offer discount, priority support, and retention call",2026-02-07 16:42:44
+5,0,0.0393,Low,Regular engagement and customer satisfaction follow-up,2026-02-07 16:42:44
+6,1,1.0,High,"Offer discount, priority support, and retention call",2026-02-07 16:42:44
+7,0,0.0,Low,Regular engagement and customer satisfaction follow-up,2026-02-07 16:42:44
+8,0,0.0393,Low,Regular engagement and customer satisfaction follow-up,2026-02-07 16:45:02
+9,1,1.0,High,"Offer discount, priority support, and retention call",2026-02-07 16:45:02
+10,0,0.0393,Low,Regular engagement and customer satisfaction follow-up,2026-02-07 16:45:02
+11,1,1.0,High,"Offer discount, priority support, and retention call",2026-02-07 16:45:02
+12,0,0.0,Low,Regular engagement and customer satisfaction follow-up,2026-02-07 16:45:02
