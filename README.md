@@ -100,7 +100,19 @@ python test_preprocessing.py
 
 ## 🤖 Model
 
-The trained model is saved under `model/` using `joblib`. The FastAPI backend loads this artifact at startup and exposes prediction endpoints. Both single-record and batch prediction (via `test_data/batch_test/`) are supported.
+The model is a **Decision Tree Classifier** (scikit-learn) with `max_depth=5` and `random_state=42`, trained on an 80/20 stratified train-test split.
+
+**Training script:** `model/train.py`
+
+```bash
+python model/train.py
+```
+
+The trained model is saved as `model/decision_tree.pkl` via `joblib`. The FastAPI backend loads this artifact at startup and exposes prediction endpoints. Both single-record and batch prediction (via `test_data/batch_test/`) are supported.
+
+Training prints:
+- Overall accuracy score
+- Full classification report (precision, recall, F1 per class)
 
 ---
 
